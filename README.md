@@ -5,7 +5,7 @@
 - Experienced in DevOps, CI/CD, and cloud technologies
 - Building web and mobile apps with Flutter and modern stacks
 - Learning AWS and MLOps
-- CBC Content Team Member
+- CBC Club Team Member
 - MIT ADT University, Pune
 
 ## 📫 Connect
