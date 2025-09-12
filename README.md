@@ -19,18 +19,6 @@
 - Cloud/DevOps: Docker, Kubernetes, AWS, Azure AI, GitHub Actions, Terraform
 - Web/Mobile: Flutter, React, Node.js, Firebase, REST, WebSocket
 
-## 📊 GitHub Stats (accurate and modern)
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Atharva-007&show_icons=true&include_all_commits=true&count_private=true&rank_icon=percentile&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Atharva-007&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva-007&layout=compact&langs_count=10&theme=radical&hide_border=true&card_width=350" alt="Top Languages" />
-</p>
-
-
-
-
 ## 📌 Featured Projects
 <p align="left">
   <a href="https://github.com/Atharva-007/Rizz-Ai---Smart-Assistant">
