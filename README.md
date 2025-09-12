@@ -28,6 +28,10 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva-007&layout=compact&langs_count=10&theme=radical&hide_border=true&card_width=350" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <b>Total contributions (all years): 156</b>
+</p>
+
 
 
 
