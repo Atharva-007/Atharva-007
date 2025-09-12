@@ -1,48 +1,83 @@
-# 👋 Hi, I'm Atharva Gawali
-
-**AI Engineer & MLOps Enthusiast | Building Cloud-Native AI Solutions | Kubernetes & Docker Certified**
-
-I'm a final-year Computer Science student at MIT ADT University, passionate about bridging the gap between cutting-edge AI research and scalable, production-ready systems. My focus is on Generative AI, fine-tuning large language models (LLMs), and architecting robust MLOps pipelines.
-
-## 🚀 Core Competencies
-
-- **🤖 AI/ML Engineering:** Generative AI, LLM Fine-Tuning, Deep Learning, Natural Language Processing (NLP)
-- **☁️ Cloud & DevOps:** Kubernetes (KCNA), Docker, AWS, Azure AI, CI/CD, GitOps
-- **💻 Full-Stack Development:** Flutter, React.js, Node.js, Firebase
-- **🧠 MLOps:** Model Orchestration, Containerization, Scalable Deployment, Monitoring
-
-## 🔧 Technologies & Tools
-
-**Languages:** `Python`, `Dart`, `JavaScript`, `Java`, `SQL`, `Bash`
-**AI/ML Frameworks:** `TensorFlow`, `Keras`, `PyTorch`, `Hugging Face`, `LangChain`
-**Cloud & DevOps:** `Docker`, `Kubernetes`, `AWS`, `Azure AI`, `GitHub Actions`, `Terraform`
-**Web & Mobile:** `Flutter`, `React`, `Node.js`, `Firebase`, `REST APIs`, `WebSocket`
-
-## 📜 Certifications
-
-I am committed to continuous learning and mastery of in-demand technologies.
-
-- **IBM:** Generative AI Advance Fine-Tuning for LLMs • Generative AI Engineering
-- **DeepLearning.AI:** Deep Learning Specialization • Convolutional Neural Networks
-- **Docker, Inc.:** Docker Foundations Professional Certificate
-- **Microsoft & LinkedIn:** Azure AI Essentials
-- **LinkedIn:** Kubernetes and Cloud Native Associate (KCNA) Cert Prep
-
-## 📊 GitHub Stats
+<!-- Special profile README: https://github.com/Atharva-007 -->
+<h1 align="center">👋 Hi, I'm Atharva Gawali</h1>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=atharvagawali&show_icons=true&theme=radical" alt="Atharva's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=atharvagawali&theme=radical" alt="GitHub Streak" />
+  <b>AI Engineer & MLOps Enthusiast • Cloud-Native AI • Kubernetes & Docker</b><br/>
+  Building reliable, scalable AI systems from research to production.
 </p>
 
-## 🌐 Let's Connect!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Atharva-007&style=for-the-badge&color=blueviolet" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/Atharva-007?style=for-the-badge&color=0ea5e9" alt="followers" />
+  <img src="https://img.shields.io/github/stars/Atharva-007?affiliations=OWNER,ORGANIZATION_MEMBER&style=for-the-badge&color=22c55e" alt="total stars" />
+</p>
 
-I'm always open to discussing exciting new projects, research opportunities, or the latest in AI and cloud technology.
+<!-- Live badges generated daily by workflow (lifetime across GitHub) -->
+<p align="center">
+  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Atharva-007/Atharva-007/output/badges/total_commits.json" alt="Total commits (lifetime)" />
+  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Atharva-007/Atharva-007/output/badges/total_prs.json" alt="PRs opened (lifetime)" />
+  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Atharva-007/Atharva-007/output/badges/total_issues.json" alt="Issues opened (lifetime)" />
+  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Atharva-007/Atharva-007/output/badges/total_reviews.json" alt="Reviews (lifetime)" />
+</p>
 
-- **LinkedIn:** [https://www.linkedin.com/in/atharva-gawali-b0a468233/](https://www.linkedin.com/in/atharva-gawali-b0a468233/)
-- **Portfolio:** [Your Portfolio Website Link] *(Highly Recommended to Create One)*
-- **Location:** Pune, Maharashtra, India
+## 🚀 Core Competencies
+- 🤖 AI/ML Engineering: Generative AI, LLM Fine-Tuning, DL, NLP
+- ☁️ Cloud & DevOps: Kubernetes (KCNA), Docker, AWS, Azure AI, CI/CD, GitOps
+- 💻 Full-Stack: Flutter, React.js, Node.js, Firebase
+- 🧠 MLOps: Orchestration, Containerization, Scalable Deployment, Monitoring
+
+## 🧰 Technologies & Tools
+- Languages: Python, Dart, JavaScript, Java, SQL, Bash
+- AI/ML: TensorFlow, Keras, PyTorch, Hugging Face, LangChain
+- Cloud/DevOps: Docker, Kubernetes, AWS, Azure AI, GitHub Actions, Terraform
+- Web/Mobile: Flutter, React, Node.js, Firebase, REST, WebSocket
+
+## 🏅 Certifications
+<!-- CERTS:START - Automatically updated by credly-sync.yml -->
+<p>Loading your certifications… First run of the workflow will populate this section.</p>
+<!-- CERTS:END -->
+
+## 📊 GitHub Stats (accurate and modern)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Atharva-007&show_icons=true&include_all_commits=true&count_private=true&rank_icon=percentile&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Atharva-007&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva-007&layout=compact&langs_count=10&theme=radical&hide_border=true&card_width=350" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Atharva-007&theme=radical&no-frame=true&margin-w=8" alt="GitHub Trophies" />
+</p>
+
+<!-- Rich metrics panel generated by workflow -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-metrics.svg" />
+    <img src="./github-metrics.svg" alt="GitHub Metrics" />
+  </picture>
+</p>
+
+## 📌 Featured Projects
+<p align="left">
+  <a href="https://github.com/Atharva-007/Rizz-Ai---Smart-Assistant">
+    <img align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=Atharva-007&repo=Rizz-Ai---Smart-Assistant&theme=radical&hide_border=true" />
+  </a>
+  <a href="https://github.com/Atharva-007/Ml-pipeline">
+    <img align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=Atharva-007&repo=Ml-pipeline&theme=radical&hide_border=true" />
+  </a>
+</p>
+
+## 🐍 Contribution Snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharva-007/Atharva-007/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Atharva-007/Atharva-007/output/github-contribution-grid-snake.svg" alt="snake animation" />
+  </picture>
+</p>
+
+## 🌐 Connect
+- LinkedIn: https://www.linkedin.com/in/atharva-gawali-b0a468233/
+- Location: Pune, Maharashtra, India
 
 ---
-
-⭐ *From [atharvagawali](https://github.com/atharvagawali)*
+⭐ From https://github.com/Atharva-007
