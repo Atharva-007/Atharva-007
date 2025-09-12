@@ -2,7 +2,7 @@
 <h1 align="center">👋 Hi, I'm Atharva Gawali</h1>
 
 <p align="center">
-  <b>AI Engineer & MLOps Enthusiast • Cloud-Native AI • Kubernetes & Docker</b><br/>
+  <b>ML/AI & MLOps Enthusiast • Cloud-Native AI • Kubernetes & Docker</b><br/>
   Building reliable, scalable AI systems from research to production.
 </p>
 
