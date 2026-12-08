@@ -3,105 +3,61 @@
 <h1 align="center">👋 Hi, I'm Atharva Gawali</h1>
 
 <p align="center">
-  <strong>AI Engineer | Machine Learning Engineer | GenAI &amp; MLOps</strong><br />
-  Building, evaluating, optimizing, and deploying intelligent AI systems for real-world applications.
+  <strong>AI Engineer | GenAI &amp; LLM Applications | Applied ML &amp; Computer Vision | MLOps</strong><br />
+  Building useful AI products, from model and data workflows to user-facing applications.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AI+Engineering+%7C+Machine+Learning;Generative+AI+%7C+LLMs+%7C+RAG;AI+Agents+%7C+Model+Evaluation;MLOps+%7C+Cloud+AI+%7C+Production+Systems" alt="AI engineering, machine learning, generative AI, agents, and MLOps" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Generative+AI+%7C+LLM+Applications;Applied+Machine+Learning+%7C+Computer+Vision;AI+Evaluation+%7C+Responsible+AI+Workflows;Python+%7C+TypeScript+%7C+Cloud+%26+MLOps" alt="Generative AI, machine learning, computer vision, evaluation, and MLOps" />
 </p>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm an AI Engineer passionate about developing intelligent applications and taking AI solutions from development to production.
+I build AI-enabled applications and ML projects, with a focus on practical use cases, clear evaluation, and dependable software. My projects include an offline voice-and-vision assistant, an AI job-search and resume-preparation product, computer-vision experiments, and an agent skill for reviewing AI applications.
 
-My work focuses on:
+I'm interested in AI-focused opportunities across **AI/ML engineering, applied AI, GenAI and LLM engineering, computer vision, AI product/software engineering, and MLOps/AI platform engineering**.
 
-- **AI Engineering:** Building production-ready AI applications, LLM-powered systems, and intelligent workflows.
-- **Generative AI &amp; LLMs:** RAG architectures, vector databases, prompt engineering, and AI agents.
-- **Machine Learning:** Deep learning, computer vision, NLP, model development, and inference optimization.
-- **Model Evaluation:** Production model evaluation, testing, performance analysis, quality validation, and optimization.
-- **MLOps &amp; Deployment:** ML pipelines, Docker, Kubernetes, CI/CD, model serving, and monitoring.
-- **Cloud AI:** AWS AI services, cloud-native architectures, scalable APIs, and production infrastructure.
+## Focus Areas
 
-I enjoy working across the complete AI lifecycle — from experimentation and development to evaluation, deployment, and continuous improvement.
+- **Generative AI:** LLM integrations, structured outputs, prompt and context design, RAG and agent workflows.
+- **AI quality and evaluation:** Testing AI application flows, checking grounded outputs, and reviewing model behavior and failure cases.
+- **Applied machine learning:** Data preparation, model training and evaluation, classification, and computer vision.
+- **Multimodal and local AI:** Voice- and camera-based interactions, image recognition, and privacy-conscious local inference.
+- **AI product engineering:** Connecting model capabilities to APIs, web applications, data stores, and user workflows.
+- **MLOps and cloud:** ML pipelines, containerization, deployment workflows, and monitoring.
 
-## 🧠 Core Technical Skills
+## Technology Stack
 
-| Domain | Technologies &amp; Expertise |
+| Area | Technologies |
 | --- | --- |
-| AI Engineering | Generative AI, LLM Applications, AI Workflows |
-| LLM &amp; RAG | LangChain, Vector Databases, Embeddings, Retrieval, Prompt Engineering |
-| AI Agents | Agentic AI, LangGraph, Tool Calling, Multi-Agent Workflows |
-| Machine Learning | Scikit-learn, TensorFlow, PyTorch, Keras |
-| Deep Learning | Neural Networks, CNNs, Model Optimization |
-| Computer Vision &amp; NLP | Image Processing, Object Detection, Text Processing |
-| Model Evaluation | Model Testing, Evaluation Frameworks, Quality Assessment, Optimization |
-| MLOps | ML Pipelines, Model Serving, Monitoring, Experiment Tracking |
-| Cloud &amp; Infrastructure | AWS, Azure AI, Docker, Kubernetes |
-| Backend Engineering | Python, FastAPI, Node.js, REST APIs |
-| DevOps &amp; Automation | Git, GitHub Actions, CI/CD, Terraform |
+| Languages | Python, TypeScript, JavaScript, Dart, SQL |
+| AI / ML | OpenAI API, Ollama, Hugging Face, PyTorch, TensorFlow, scikit-learn, OpenCV |
+| LLM application patterns | Structured outputs, RAG, embeddings, tool use, agent workflows, evaluation |
+| Web / backend / data | Next.js, React, Node.js, REST APIs, Supabase, PostgreSQL |
+| Cloud / delivery | AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions, CI/CD |
+| Mobile | Flutter |
 
-## 🛠️ Technology Stack
+## Featured Projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" alt="Python, PyTorch, TensorFlow, scikit-learn, and OpenCV" /><br />
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,githubactions" alt="AWS, Azure, Docker, Kubernetes, Terraform, and GitHub Actions" /><br />
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,flutter" alt="FastAPI, Flask, Node.js, React, and Flutter" /><br />
-  <img src="https://skillicons.dev/icons?i=java,js,dart,postgres,mongodb,git,github" alt="Java, JavaScript, Dart, PostgreSQL, MongoDB, Git, and GitHub" />
-</p>
+- [**llm-app-review-skill**](https://github.com/Atharva-007/llm-app-review-skill) — An evidence-based agent skill for reviewing LLM, RAG, agent, computer-vision, and other AI applications for production readiness.
+- [**JOB-Ai**](https://github.com/Atharva-007/Job---AI) — Job discovery and resume matching with reviewable, evidence-grounded AI tailoring; built with Next.js, TypeScript, Supabase, PostgreSQL, and OpenAI.
+- [**Rizz AI Smart Assistant**](https://github.com/Atharva-007/Rizz-Ai---Smart-Assistant) — An offline voice-controlled assistant with camera-based vision and local AI.
+- [**ML Pipeline**](https://github.com/Atharva-007/Ml-pipeline) — An end-to-end classification workflow covering data preparation, model training, evaluation, and serialization.
+- [**GrainGrade Detection**](https://github.com/Atharva-007/Grain---Detection-Model) — Computer-vision work on finger millet grain-grade detection.
 
-**AI Ecosystem:** Hugging Face • LangChain • LangGraph • Vector Databases • LLM APIs • RAG • AI Agents
-
-## ⚙️ Areas of Engineering
-
-- 🤖 **AI Application Development** — Designing and developing intelligent, AI-powered products.
-- 🔍 **RAG Engineering** — Building retrieval pipelines, knowledge-based systems, and contextual AI applications.
-- 🧠 **AI Agents** — Developing tool-using agents and automated intelligent workflows.
-- 📊 **Model Evaluation &amp; Testing** — Evaluating production models, testing outputs, measuring quality, and optimizing performance.
-- 🏗️ **MLOps Engineering** — Automating ML workflows, containerization, deployment, and model lifecycle management.
-- ☁️ **Cloud AI Engineering** — Deploying scalable AI backends and integrating cloud-based AI services.
-
-## 📌 Featured Projects
-
-<p align="left">
-  <a href="https://github.com/Atharva-007/Rizz-Ai---Smart-Assistant">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Atharva-007&amp;repo=Rizz-Ai---Smart-Assistant&amp;theme=radical&amp;hide_border=true" alt="Rizz AI Smart Assistant repository card" />
-  </a>
-  <a href="https://github.com/Atharva-007/Ml-pipeline">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Atharva-007&amp;repo=Ml-pipeline&amp;theme=radical&amp;hide_border=true" alt="ML pipeline repository card" />
-  </a>
-</p>
-
-## 📈 GitHub Statistics
+## GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Atharva-007&amp;show_icons=true&amp;theme=radical&amp;hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Atharva-007&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva-007&amp;layout=compact&amp;theme=radical&amp;hide_border=true" alt="Most-used programming languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva-007&amp;layout=compact&amp;theme=radical&amp;hide_border=true" alt="Most-used programming languages" />
-</p>
+## Connect
 
-## 🌐 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/atharva-gawali-615604432/)
+- [GitHub](https://github.com/Atharva-007)
+- Pune, Maharashtra, India
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/atharva-gawali-615604432/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn profile" />
-  </a>
-  <a href="https://github.com/Atharva-007">
-    <img src="https://img.shields.io/badge/GitHub-Atharva--007-black?style=for-the-badge&amp;logo=github" alt="GitHub profile" />
-  </a>
-</p>
-
-📍 Pune, Maharashtra, India
-
----
-
-<p align="center">
-  <strong>Building Intelligent Systems. Engineering AI for the Real World.</strong><br />
-  ⭐ Thanks for visiting my profile!
-</p>
+<p align="center"><strong>Building practical AI systems with solid engineering.</strong></p>
